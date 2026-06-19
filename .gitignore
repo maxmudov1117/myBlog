@@ -1,0 +1,22 @@
+# Claude Code — shaxsiy lokal sozlamalar
+.claude/settings.local.json
+
+# OS
+.DS_Store
+
+# --- Python / Django backend ---
+backend/.venv/
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+__pycache__/
+*.py[cod]
+.env
+.env.local
+*.env
+
+# --- Node / Next.js frontend (keyin) ---
+node_modules/
+.next/
+dist/
+build/
